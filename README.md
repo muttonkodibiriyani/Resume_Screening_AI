@@ -146,7 +146,7 @@ See [`docs/AZURE_DEPLOYMENT.md`](./docs/AZURE_DEPLOYMENT.md) for the full bootst
 - Protected attributes never scored.
 - Full audit log with IP capture.
 
-Found a vulnerability? Email **security@alshaya.com** — do not open a public issue.
+Found a vulnerability? Email **security@jobybots.com** — do not open a public issue.
 
 ---
 
